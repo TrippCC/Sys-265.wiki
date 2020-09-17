@@ -10,6 +10,6 @@ set: SELinux to disabled instead of enforcing
 
 make sure to add port 80 to the firewall
 
-add plugins to add hosts: https://kifarunix.com/how-to-install-nagios-plugins-and-nrpe-agents-on-centos-7-rhel-7-fedora-29/ 
+add plugins to add hosts: https://www.cloud2help.com/how-to-add-hosts-in-nagios-serveron-redhat-centos-7-and-8/ 
 
 adding hosts: https://kifarunix.com/add-hosts-to-nagios-server-for-monitoring/ <-- you are here
