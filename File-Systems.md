@@ -11,7 +11,7 @@ Linking the mounted gluster file and the default apache path: https://linux.die.
 We wanted to use glusterfs in a way that would allow us to link together
 the /var/www/html directory with the /client/glusterfs directory, such that the apache server could serve the source files from the gluster brick, instead of relying on local storage.
 
-To do this, we found a package called "lndir" that does just that - links two directories symbolically.
+To do this, we found a package called "lndir" that does just that - links two directories.
 
 
 The syntax used in this case was "lndir /client/glusterfs /var/www/html" where the first attribute given
